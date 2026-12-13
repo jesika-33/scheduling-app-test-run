@@ -1,0 +1,258 @@
+Switched to context "kind-sched-exp".
+namespace/ingress-nginx unchanged
+serviceaccount/ingress-nginx unchanged
+serviceaccount/ingress-nginx-admission unchanged
+role.rbac.authorization.k8s.io/ingress-nginx unchanged
+role.rbac.authorization.k8s.io/ingress-nginx-admission unchanged
+clusterrole.rbac.authorization.k8s.io/ingress-nginx unchanged
+clusterrole.rbac.authorization.k8s.io/ingress-nginx-admission unchanged
+rolebinding.rbac.authorization.k8s.io/ingress-nginx unchanged
+rolebinding.rbac.authorization.k8s.io/ingress-nginx-admission unchanged
+clusterrolebinding.rbac.authorization.k8s.io/ingress-nginx unchanged
+clusterrolebinding.rbac.authorization.k8s.io/ingress-nginx-admission unchanged
+configmap/ingress-nginx-controller configured
+service/ingress-nginx-controller unchanged
+service/ingress-nginx-controller-admission unchanged
+deployment.apps/ingress-nginx-controller configured
+job.batch/ingress-nginx-admission-create created
+job.batch/ingress-nginx-admission-patch created
+ingressclass.networking.k8s.io/nginx unchanged
+validatingwebhookconfiguration.admissionregistration.k8s.io/ingress-nginx-admission configured
+pod/ingress-nginx-controller-8bf94c74f-jm25c condition met
+serviceaccount/metrics-server created
+clusterrole.rbac.authorization.k8s.io/system:aggregated-metrics-reader created
+clusterrole.rbac.authorization.k8s.io/system:metrics-server created
+rolebinding.rbac.authorization.k8s.io/metrics-server-auth-reader created
+clusterrolebinding.rbac.authorization.k8s.io/metrics-server:system:auth-delegator created
+clusterrolebinding.rbac.authorization.k8s.io/system:metrics-server created
+service/metrics-server created
+deployment.apps/metrics-server created
+apiservice.apiregistration.k8s.io/v1beta1.metrics.k8s.io created
+deployment.apps/metrics-server patched
+Waiting for deployment "metrics-server" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "metrics-server" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "metrics-server" rollout to finish: 1 old replicas are pending termination...
+deployment "metrics-server" successfully rolled out
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 857B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 2.4s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B 0.0s done
+#4 DONE 0.0s
+
+#5 [builder 1/4] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#5 ...
+
+#6 [internal] load build context
+#6 transferring context: 37.20kB 0.1s done
+#6 DONE 0.1s
+
+#5 [builder 1/4] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0B / 12.12MB 0.2s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 1.05MB / 12.12MB 0.3s
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0B / 248B 0.2s
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.2s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 5.24MB / 12.12MB 0.5s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 9.44MB / 12.12MB 0.6s
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.5s done
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.8s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.8s done
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.9s done
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 2.10MB / 29.84MB 1.1s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 4.19MB / 29.84MB 1.2s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 7.34MB / 29.84MB 1.4s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 10.49MB / 29.84MB 1.5s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 12.58MB / 29.84MB 1.7s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 15.73MB / 29.84MB 1.8s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 18.87MB / 29.84MB 2.0s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 20.97MB / 29.84MB 2.1s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 24.12MB / 29.84MB 2.3s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 26.21MB / 29.84MB 2.4s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.36MB / 29.84MB 2.6s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 3.1s done
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.0s done
+#5 DONE 4.2s
+
+#5 [builder 1/4] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#5 DONE 4.3s
+
+#5 [builder 1/4] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 2.0s done
+#5 DONE 6.3s
+
+#5 [builder 1/4] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233
+#5 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.3s done
+#5 DONE 6.6s
+
+#7 [builder 2/4] WORKDIR /build
+#7 ...
+
+#8 [stage-1 2/6] WORKDIR /srv
+#8 DONE 0.6s
+
+#7 [builder 2/4] WORKDIR /build
+#7 DONE 0.6s
+
+#9 [builder 3/4] COPY requirements.txt .
+#9 DONE 0.1s
+
+#10 [builder 4/4] RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
+#10 2.288 Collecting fastapi<1,>=0.115 (from -r requirements.txt (line 1))
+#10 2.391   Downloading fastapi-0.166.0-py3-none-any.whl.metadata (27 kB)
+#10 2.444 Collecting uvicorn<1,>=0.30 (from -r requirements.txt (line 2))
+#10 2.456   Downloading uvicorn-0.56.0-py3-none-any.whl.metadata (6.8 kB)
+#10 3.082 Collecting SQLAlchemy<2.1,>=2.0 (from -r requirements.txt (line 3))
+#10 3.094   Downloading sqlalchemy-2.0.59-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.6 kB)
+#10 3.168 Collecting psycopg2-binary<3,>=2.9 (from -r requirements.txt (line 4))
+#10 3.180   Downloading psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+#10 3.200 Collecting prometheus-client<1,>=0.20 (from -r requirements.txt (line 5))
+#10 3.211   Downloading prometheus_client-0.26.0-py3-none-any.whl.metadata (2.1 kB)
+#10 3.243 Collecting starlette>=1.6.0 (from fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 3.254   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#10 3.277 Collecting anyio>=4.1.0 (from fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 3.289   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#10 3.401 Collecting pydantic>=2.9.0 (from fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 3.413   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#10 3.464 Collecting typing-extensions>=4.8.0 (from fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 3.476   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 3.496 Collecting typing-inspection>=0.4.2 (from fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 3.508   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#10 3.525 Collecting annotated-doc>=0.0.2 (from fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 3.537   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#10 3.565 Collecting opentelemetry-api>=1.44.0 (from fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 3.578   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#10 3.601 Collecting click>=7.0 (from uvicorn<1,>=0.30->-r requirements.txt (line 2))
+#10 3.613   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 3.629 Collecting h11>=0.8 (from uvicorn<1,>=0.30->-r requirements.txt (line 2))
+#10 3.641   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 3.794 Collecting greenlet>=1 (from SQLAlchemy<2.1,>=2.0->-r requirements.txt (line 3))
+#10 3.806   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#10 3.839 Collecting idna>=2.8 (from anyio>=4.1.0->fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 3.851   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+#10 3.876 Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 3.888   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#10 4.780 Collecting pydantic-core==2.50.5 (from pydantic>=2.9.0->fastapi<1,>=0.115->-r requirements.txt (line 1))
+#10 4.791   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#10 4.822 Downloading fastapi-0.166.0-py3-none-any.whl (161 kB)
+#10 4.841 Downloading uvicorn-0.56.0-py3-none-any.whl (88 kB)
+#10 4.855 Downloading sqlalchemy-2.0.59-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.5 MB)
+#10 4.979    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 28.6 MB/s eta 0:00:00
+#10 4.991 Downloading psycopg2_binary-2.9.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+#10 5.146    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 28.4 MB/s eta 0:00:00
+#10 5.157 Downloading prometheus_client-0.26.0-py3-none-any.whl (64 kB)
+#10 5.170 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#10 5.182 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#10 5.199 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 5.220 Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+#10 5.245    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 28.2 MB/s eta 0:00:00
+#10 5.257 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 5.269 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#10 5.284 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#10 5.314 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#10 5.392    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 30.0 MB/s eta 0:00:00
+#10 5.402 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#10 5.417 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 5.430 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#10 5.442 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#10 5.452 Downloading idna-3.21-py3-none-any.whl (69 kB)
+#10 5.548 Installing collected packages: typing-extensions, psycopg2-binary, prometheus-client, idna, h11, greenlet, click, annotated-types, annotated-doc, uvicorn, typing-inspection, SQLAlchemy, pydantic-core, opentelemetry-api, anyio, starlette, pydantic, fastapi
+#10 8.359 Successfully installed SQLAlchemy-2.0.59 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.166.0 greenlet-3.5.6 h11-0.16.0 idna-3.21 opentelemetry-api-1.46.1 prometheus-client-0.26.0 psycopg2-binary-2.9.13 pydantic-2.14.4 pydantic-core-2.50.5 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.56.0
+#10 8.359 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 8.454 
+#10 8.454 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#10 8.454 [notice] To update, run: pip install --upgrade pip
+#10 DONE 10.6s
+
+#11 [stage-1 3/6] COPY --from=builder /install /usr/local
+#11 DONE 1.6s
+
+#12 [stage-1 4/6] COPY app ./app
+#12 DONE 0.0s
+
+#13 [stage-1 5/6] COPY seed.py .
+#13 DONE 0.0s
+
+#14 [stage-1 6/6] RUN useradd --system --uid 10001 appuser
+#14 0.369 useradd warning: appuser's uid 10001 is greater than SYS_UID_MAX 999
+#14 DONE 0.4s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 2.2s done
+#15 exporting manifest sha256:a2b96ae45ea25a2c93eacb665c9a18589a02407704dfe9a4bc61d37bc75b926a done
+#15 exporting config sha256:63d384e13330c0f74771c0e66a70be600fed46cf67b32cabeb0d133bc042ec45 0.0s done
+#15 exporting attestation manifest sha256:558259e0006dc213a7ed69829aca53095b23a4bf4aaea087fae5271fd042cdd8 0.0s done
+#15 exporting manifest list sha256:0059ba3b0b5f9a7fd5989d95fe9b03df1723093152cc4a54892f51b65af66f92 0.0s done
+#15 naming to docker.io/library/scheduling-api:exp-021b0a5
+#15 naming to docker.io/library/scheduling-api:exp-021b0a5 done
+#15 unpacking to docker.io/library/scheduling-api:exp-021b0a5
+#15 unpacking to docker.io/library/scheduling-api:exp-021b0a5 1.0s done
+#15 DONE 3.3s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 222B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/nginx:1.27-alpine
+#2 ...
+
+#3 [auth] library/nginx:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/nginx:1.27-alpine
+#2 DONE 1.4s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B 0.0s done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+#5 resolve docker.io/library/nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 19.57kB 0.0s done
+#6 DONE 0.0s
+
+#7 [2/3] COPY nginx.conf /etc/nginx/conf.d/default.conf
+#7 CACHED
+
+#8 [3/3] COPY public/ /usr/share/nginx/html/
+#8 DONE 1.0s
+
+#9 exporting to image
+#9 exporting layers 0.1s done
+#9 exporting manifest sha256:cf6d9c45c40a9bc2a3ad8b8125570a4dffe09eed356b2066171ba7e57530f8ab
+#9 exporting manifest sha256:cf6d9c45c40a9bc2a3ad8b8125570a4dffe09eed356b2066171ba7e57530f8ab 0.0s done
+#9 exporting config sha256:0715d463e9a5d5cb83d7541201c96f4332271381a993396f4b6860fe5fa1da79 0.0s done
+#9 exporting attestation manifest sha256:596f46c6dc5d82266a44dcaac71c10d89014386518cd4a865820afc54a69bc9e 0.0s done
+#9 exporting manifest list sha256:095395f27932d59535ad5353458e34c72d905f10e4ecc0e4eba23a203d4e55e6 0.0s done
+#9 naming to docker.io/library/scheduling-frontend:exp-021b0a5 done
+#9 unpacking to docker.io/library/scheduling-frontend:exp-021b0a5 0.0s done
+#9 DONE 0.2s
+Image: "scheduling-api:exp-021b0a5" with ID "sha256:0059ba3b0b5f9a7fd5989d95fe9b03df1723093152cc4a54892f51b65af66f92" not yet present on node "sched-exp-control-plane", loading...
+Image: "scheduling-frontend:exp-021b0a5" with ID "sha256:095395f27932d59535ad5353458e34c72d905f10e4ecc0e4eba23a203d4e55e6" not yet present on node "sched-exp-control-plane", loading...
+namespace/scheduling created
+secret/db-credentials created
+service/db created
+deployment.apps/db created
+error: no matching resources found

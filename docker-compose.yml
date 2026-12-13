@@ -1,0 +1,39 @@
+# Run the whole app on your own machine:  docker compose up --build
+#   frontend  http://localhost:8080
+#   API       http://localhost:8000/docs   (interactive API documentation)
+#   metrics   http://localhost:8000/metrics
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: scheduler
+      POSTGRES_PASSWORD: scheduler   # local development only; real deployments use a Kubernetes Secret
+      POSTGRES_DB: scheduling
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scheduler -d scheduling"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build: ./api
+    environment:
+      DATABASE_URL: postgresql+psycopg2://scheduler:scheduler@db:5432/scheduling
+      ENABLE_LOAD_ENDPOINTS: "true"   # adds /api/load/cpu for load-test experiments
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+
+volumes:
+  dbdata:
